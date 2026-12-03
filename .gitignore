@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# API 키
+.env
+
+# 실습 코드를 실행하면 생기는 파일
+audit.jsonl
+.partner_state.json
+*.bak
+payments.jsonl
+effects.jsonl
+
+# OS
+.DS_Store
